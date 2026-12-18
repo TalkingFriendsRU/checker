@@ -1,5 +1,5 @@
 {
-  "last_checked": 1797583029,
+  "last_checked": 1797607238,
   "apps": [
     {
       "name": "Talking Tom Cat",
@@ -14,7 +14,7 @@
       "name": "Talking Ben the Dog",
       "id": "com.outfit7.talkingben",
       "url": "https://play.google.com/store/apps/details?id=com.outfit7.talkingben",
-      "version": "5.0.3.868",
+      "version": "5.0.4.896",
       "updated_ts": 1797434361,
       "icon": "https://play-lh.googleusercontent.com/CDQpAazzbkH12eOe2ROVfBzXx7y2idfME1aR_wmP5dPBUzEjSSXAqFlGbCIzvyTQTrQfRIy40udavy_5rMhgtq4",
       "status": "ok"
@@ -141,7 +141,7 @@
       "id": "com.outfit7.mytalkingtomfriends",
       "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtomfriends",
       "version": "Varies with device",
-      "updated_ts": 1797504264,
+      "updated_ts": 1797602300,
       "icon": "https://play-lh.googleusercontent.com/_okONEYmYP-Mt3ilEit1cK-T2AXlQiliNxvglXAq9QESyfAxhpDebbqJblYg8jnDmI90buQ6rfMkIrRVzipj",
       "status": "ok"
     },
@@ -176,7 +176,7 @@
       "name": "My Talking Tom Friends 2",
       "id": "com.outfit7.mytalkingtomfriends2",
       "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtomfriends2",
-      "version": "26.6.0.25871",
+      "version": "26.6.1.25892",
       "updated_ts": 1796045950,
       "icon": "https://play-lh.googleusercontent.com/yuivsShZkyfg0ITz9azBh-ZU6p-XtbWRpJ1qA_3nEPtZcvrBMrmufyJROLtK-2X9nBg_iDA_IwIHTn3Mw1V2y0A",
       "status": "ok"
